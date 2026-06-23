@@ -1,0 +1,25 @@
+# core — graph-vector store
+sqlite-vec>=0.1.6
+
+# embeddings — sentence transformers (CPU-friendly baseline)
+torch>=2.0
+transformers>=4.36
+
+# discourse segmentation — Feng-Hirst CRF for EDU parsing + RST tree
+# not on PyPI; install from source:
+#   git clone https://github.com/EducationalTestingService/discourse-parser
+#   pip install -e .
+# import path: feng_hirst_parser.parse.DiscourseParser
+feng-hirst-parser
+
+# MCP server — exposes ingest pipeline as structured tools for opencode/lens
+mcp>=1.0
+
+# test
+pytest>=7.0
+
+# optional backends (see impl/helix, impl/neo4j, impl/postgres for context)
+# requests>=2.28          # helix HTTP adapter
+# neo4j>=5.14             # neo4j bolt driver
+# psycopg2-binary>=2.9    # postgres adapter
+# pgvector>=0.2           # pgvector extension bindings
